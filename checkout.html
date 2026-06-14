@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>checkout | home</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <header>
+    <div class="top-header  d-flex  align-items-center py-2">
+      <div class="container">
+        <div class="row ">
+          <div class="col-6  col-md-2  mt-2 col-md-4">
+            <a href="">
+              <img width="50" class="rounded-circle" height="50" src="images/logoo.jpg" alt="">
+            </a>
+          </div>
+          <div class="col-6  col-md-2  mt-2 col-md-4">
+            <input class="form-control" type="search" placeholder="بحث">
+          </div>
+          <div class="col-md-4 left-header d-flex  align-items-center d-none d-lg-flex justify-content-end">
+            <a class="px-2" data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+              <span>السلة</span>
+              <i class="fa-solid fa-cart-arrow-down"></i>
+
+            </a>
+            <a class="px-2" href="">
+              <span>المفضلة</span>
+              <i class="fa-solid fa-heart"></i>
+
+            </a>
+            <a class="px-2" data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+              <span>الدخول</span>
+              <i class="fa-solid fa-user"></i>
+
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="buttom-header">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+          <button class="navbar-toggler m-icon" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div>
+            <button class="navbar-toggler m-icon" type="button">
+              <i class="fa-solid fa-cart-arrow-down" data-bs-toggle="offcanvas" href="#cart" role="button"
+                aria-controls="offcanvasExample"></i>
+            </button>
+            <button class="navbar-toggler m-icon" type="button" data-bs-toggle="offcanvas" href="#login" role="button"
+              aria-controls="offcanvasExample">
+              <i class="fa-solid fa-user"></i>
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">قصص</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">تعليمية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أطفال</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أندلسيات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أدب</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <!-- cart -->
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="row row-min-card">
+          <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+            <img class="img-fluid w-25" src="images/books/book3.jpg" alt="">
+            <p> متعة القراءة</p>
+
+            <div class="btn-group btns-quantity-mini">
+              <button type="button" class="btn btns">+</button>
+              <button type="button" class="btn btns">1</button>
+              <button type="button" class="btn btns">-</button>
+            </div>
+
+          </div>
+          <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+            <img class="img-fluid w-25" src="images/books/book2.jpg" alt="">
+            <p> انفعالات النفس</p>
+
+            <div class="btn-group btns-quantity-mini">
+              <button type="button" class="btn btns">+</button>
+              <button type="button" class="btn btns">1</button>
+              <button type="button" class="btn btns">-</button>
+            </div>
+
+          </div>
+          <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+            <img class="img-fluid w-25" src="images/books/book4.jpg" alt="">
+            <p> سقطرى</p>
+
+            <div class="btn-group btns-quantity-mini">
+              <button type="button" class="btn btns">+</button>
+              <button type="button" class="btn btns">1</button>
+              <button type="button" class="btn btns">-</button>
+            </div>
+
+          </div>
+
+
+        </div>
+        <div class="d-flex flex-column gap-2">
+          <p class="alert alert-danger p-3 my-3 text-center">السعر الإجمالي 250 دولار</p>
+          <a href="cart.html"><button class="btn w-100 f-btn">عرض السلة </button></a>
+          <a href="checkout.html"><button class="btn w-100 f-btn">إتمام الطلب</button></a>
+
+        </div>
+      </div>
+    </div>
+
+    <!--end cart -->
+    <!-- login -->
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="login">تسجيل الدخول </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body mini-login">
+        <div>
+          <form>
+            <div class="mb-3">
+              <label for="email" class="form-label"> البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text"></div>
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">كلمة المرور</label>
+              <input type="password" class="form-control" id="password">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="exampleCheck1">
+              <label class="form-check-label" for="exampleCheck1"> تذكر بياناتي</label>
+            </div>
+            <button type="submit" class="btn f-btn w-100">تسجيل الدخول</button>
+          </form>
+          <div class="alert alert-danger my-3 text-center"><a href="">انقر هنا في حال نسيت كلمة المرور</a></div>
+          <hr>
+
+          <div class="text-center mt-3">
+            <i class="fa-regular fa-user fa-3x"></i>
+            <p>لا يوجد لديك حساب ؟؟</p>
+            <a href="" class="btn f-btn w-100 ">إنشاء حساب جديد</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--end login -->
+  </header>
+
+
+  <section class="bunner2">
+    <h1 class="category-title">  تفاصيل الشحن</h1>
+  </section>
+
+  <section class="mt-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 col-12 mb-4">
+          <div class="user-info">
+            <h4 class="title-check">معلومات الشحن </h4>
+            <div class="mt-3">
+              <label for="" class="form-label">الاسم:</label>
+              <input type="text" class="form-control" placeholder="الرجاء ادخال الاسم">
+            </div>
+
+            <div class="mt-3">
+              <label for="" class="form-label">الإيميل:</label>
+              <input type="text" class="form-control" placeholder="الرجاء ادخال البريد الالكتروني">
+            </div>
+
+            <div class="mt-3">
+              <label for="" class="form-label">الرقم:</label>
+              <input type="tel" id="phone" class="form-control" placeholder="الرجاء ادخال رقم الهاتف">
+            </div>
+
+            <div class="mt-3">
+              <label for="" class="form-label">العنوان:</label>
+              <input class="form-control" placeholder="الرجاء ادخال العنوان الكامل">
+            </div>
+
+            <div class="mt-3">
+              <label for="" class="form-label">الدولة:</label>
+              <select class="form-select">
+                <option selected disabled>الرجاء اختيا دولتك</option>
+                <option value="sy">سوريا</option>
+                <option value="to">تركيا</option>
+                <option value="eg">مصر</option>
+                <option value="so">سودان</option>
+                <option value="fa">فلسطين</option>
+
+              </select>
+
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-6 col-12   mt-2 ">
+
+          <div class="row-min-card">
+            <div class="row px-3">
+              <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+
+                <p class="t-p-cart">المنتج</p>
+
+                <p class="t-p-cart">السعر </p>
+
+                <p class="t-p-cart">الكمية المطلوبة</p>
+
+                <p class="t-p-cart">الإجمالي</p>
+
+              </div>
+
+
+            </div>
+
+            <div class="row px-3">
+              <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+
+                <div class="d-flex flex-column flex-md-row gap-3 align-items-center">
+                  <img class="img-fluid" width="40px" src="images/books/book3.jpg" alt="">
+                  <p> متعة القراءة</p>
+                </div>
+
+                <p>25$</p>
+
+                <div class="btn-group btns-quantity-mini">
+                  <button type="button" class="btn btns">+</button>
+                  <button type="button" class="btn btns">1</button>
+                  <button type="button" class="btn btns">-</button>
+                </div>
+
+                <p>50$</p>
+
+              </div>
+
+
+            </div>
+
+            <div class="row px-3">
+              <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+
+                <div class="d-flex flex-column flex-md-row gap-3 align-items-center">
+                  <img class="img-fluid" width="40px" src="images/books/book3.jpg" alt="">
+                  <p> انفعالات النفس</p>
+                </div>
+
+                <p>25$</p>
+
+                <div class="btn-group btns-quantity-mini">
+                  <button type="button" class="btn btns">+</button>
+                  <button type="button" class="btn btns">1</button>
+                  <button type="button" class="btn btns">-</button>
+                </div>
+
+                <p>50$</p>
+
+              </div>
+
+
+            </div>
+
+            <div class="row px-3">
+              <div class="col-12 mini-cart d-flex  justify-content-between align-items-center">
+
+                <div class="d-flex flex-column flex-md-row gap-3 align-items-center">
+                  <img class="img-fluid" width="40px" src="images/books/book3.jpg" alt="">
+                  <p> سقطرى</p>
+                </div>
+
+                <p>25$</p>
+
+                <div class="btn-group btns-quantity-mini">
+                  <button type="button" class="btn btns">+</button>
+                  <button type="button" class="btn btns">1</button>
+                  <button type="button" class="btn btns">-</button>
+                </div>
+
+                <p>50$</p>
+
+              </div>
+
+
+            </div>
+
+          </div>
+          <div>
+            <p class="title-press">
+              السعر الإجمالي : 550$
+            </p>
+          </div>
+
+
+          <div class="payment mt-2">
+
+            <div>
+              <input type="radio" name="pay">
+              <label for="" class="form-label">الدفع باستخدام البيبال</label>
+            </div>
+
+            <div>
+              <input type="radio" name="pay">
+              <label for="" class="form-label">الدفع باستخدام الفيزا كارد</label>
+            </div>
+
+            <div>
+              <input type="radio" name="pay">
+              <label for="" class="form-label">الدفع عن طريق بطاقة بنكية مباشرة</label>
+            </div>
+
+            <div class="feza-card">
+              <h4 class="feza-title">الدفع بشكل الآمن عن طريق الفيزا كارد</h4>
+              <div>
+                <label for="" class="form-label">رقم البطاقة :</label>
+                <input type="text" class="form-control">
+              </div>
+
+
+              <div class="d-flex gap-2">
+                 <div class="w-100">
+                <label for="" class="form-label"> تاريخ النتهاء :</label>
+                <input type="text" class="form-control" placeholder="سنة/شهر">
+              </div>
+
+               <div class="w-100">
+                <label for="" class="form-label "> رمز الأمان :</label>
+                <input type="text" class="form-control" placeholder="CVC" >
+              </div>
+              </div>
+
+              <button class="btn pay-btn ">إتمام الطلب</button>
+            </div>
+
+          </div>
+
+        </div>
+
+
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- start footer  -->
+  <footer>
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 ff1">
+        <div class="col first-f f1">
+          <p>
+            متجرنا يسعى لتنمية شغف القراءة لدى الجميع وتسهيل الحصول على الكتب بأسعار بسيطة في متناول أيدي الجميع
+          </p>
+          <ul class="navbar-nav ul-foot">
+            <li><i class="fa-solid fa-location-dot"></i>تركيا - إسطنبول</li>
+            <li><i class="fa-solid fa-phone"></i>09674327889</li>
+            <li><i class="fa-solid fa-envelope"></i>book@gmail.com</li>
+          </ul>
+        </div>
+        <div class="col f2">
+          <h3>أهم الروابط</h3>
+          <ul class="navbar-nav">
+            <li class="mb-2"><a href="">الصفحة الرئيسية</a></li>
+            <li class="mb-2"><a href="">من نحن؟</a></li>
+            <li class="mb-2"><a href="">اتصل بنا </a></li>
+          </ul>
+        </div>
+        <div class="col f3">
+          <h3> التصنيفات</h3>
+          <ul class="navbar-nav">
+            <li class="mb-2"> <a href="">تعليمي</a></li>
+            <li class="mb-2"> <a href="">أدب</a></li>
+            <li class="mb-2"> <a href="">لغويات</a></li>
+            <li class="mb-2"> <a href=""> تطوير الذات</a></li>
+            <li class="mb-2"> <a href="">دين</a></li>
+          </ul>
+        </div>
+        <div class="col f4">
+          <h3> النشرة البريدية</h3>
+          <p>hlgtfdresaz\azsxdcf</p>
+          <form action="">
+            <input type="text" class="text-center w-100" placeholder="الرجاء إدخال البريد" class="form-control">
+            <button class="btn w-100 mt-2 f-btn">اشتراك</button>
+          </form>
+        </div>
+
+
+      </div>
+      <div class="text-center m-2 ff2">
+        <p>
+          جميع حقوق النشر محفوظة لدى متجر بيت الكتب 2025
+        </p>
+      </div>
+    </div>
+  </footer>
+  <!-- /end footer -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>

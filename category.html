@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>store | home</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <header>
+    <div class="top-header  d-flex  align-items-center py-2">
+      <div class="container">
+        <div class="row ">
+          <div class="col-6  col-md-2  mt-2 col-md-4">
+            <a href="">
+              <img width="50" class="rounded-circle" height="50" src="images/logoo.jpg" alt="">
+            </a>
+          </div>
+          <div class="col-6  col-md-2  mt-2 col-md-4">
+            <input class="form-control" type="search" placeholder="بحث">
+          </div>
+          <div class="col-md-4 left-header d-flex  align-items-center d-none d-lg-flex justify-content-end">
+            <a class="px-2" data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+              <span>السلة</span>
+              <i class="fa-solid fa-cart-arrow-down"></i>
+
+            </a>
+            <a class="px-2" href="">
+              <span>المفضلة</span>
+              <i class="fa-solid fa-heart"></i>
+
+            </a>
+            <a class="px-2" data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+              <span>الدخول</span>
+              <i class="fa-solid fa-user"></i>
+
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="buttom-header">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+          <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+          <button class="navbar-toggler m-icon" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div>
+            <button class="navbar-toggler m-icon" type="button">
+              <i class="fa-solid fa-cart-arrow-down" data-bs-toggle="offcanvas" href="#cart" role="button"
+                aria-controls="offcanvasExample"></i>
+            </button>
+            <button class="navbar-toggler m-icon" type="button" data-bs-toggle="offcanvas" href="#login" role="button"
+              aria-controls="offcanvasExample">
+              <i class="fa-solid fa-user"></i>
+            </button>
+          </div>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">قصص</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">تعليمية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أطفال</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أندلسيات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="category.html">أدب</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <!-- cart -->
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="offcanvasExampleLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="row row-min-card">
+          <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+            <img class="img-fluid w-25" src="images/books/book3.jpg" alt="">
+            <p> متعة القراءة</p>
+
+            <div class="btn-group btns-quantity-mini">
+              <button type="button" class="btn btns">+</button>
+              <button type="button" class="btn btns">1</button>
+              <button type="button" class="btn btns">-</button>
+            </div>
+
+          </div>
+          <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+            <img class="img-fluid w-25" src="images/books/book2.jpg" alt="">
+            <p> انفعالات النفس</p>
+
+            <div class="btn-group btns-quantity-mini">
+              <button type="button" class="btn btns">+</button>
+              <button type="button" class="btn btns">1</button>
+              <button type="button" class="btn btns">-</button>
+            </div>
+
+          </div>
+          <div class="col-12 mini-cart d-flex justify-content-between align-items-center">
+            <img class="img-fluid w-25" src="images/books/book4.jpg" alt="">
+            <p> سقطرى</p>
+
+            <div class="btn-group btns-quantity-mini">
+              <button type="button" class="btn btns">+</button>
+              <button type="button" class="btn btns">1</button>
+              <button type="button" class="btn btns">-</button>
+            </div>
+
+          </div>
+
+
+        </div>
+        <div class="d-flex flex-column gap-2">
+          <p class="alert alert-danger p-3 my-3 text-center">السعر الإجمالي 250 دولار</p>
+          <a href="cart.html"><button class="btn w-100 f-btn">عرض السلة </button></a>
+          <a href="checkout.html"><button class="btn w-100 f-btn">إتمام الطلب</button></a>
+
+        </div>
+      </div>
+    </div>
+
+    <!--end cart -->
+    <!-- login -->
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="login">تسجيل الدخول </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body mini-login">
+        <div>
+          <form>
+            <div class="mb-3">
+              <label for="email" class="form-label"> البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text"></div>
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">كلمة المرور</label>
+              <input type="password" class="form-control" id="password">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="exampleCheck1">
+              <label class="form-check-label" for="exampleCheck1"> تذكر بياناتي</label>
+            </div>
+            <button type="submit" class="btn f-btn w-100">تسجيل الدخول</button>
+          </form>
+          <div class="alert alert-danger my-3 text-center"><a href="">انقر هنا في حال نسيت كلمة المرور</a></div>
+          <hr>
+
+          <div class="text-center mt-3">
+            <i class="fa-regular fa-user fa-3x"></i>
+            <p>لا يوجد لديك حساب ؟؟</p>
+            <a href="" class="btn f-btn w-100 ">إنشاء حساب جديد</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--end login -->
+  </header>
+
+
+
+  <!-- start bunner -->
+  <section class="bunner">
+    <h1 class="category-title">قسم الكتب العلمية</h1>
+  </section>
+
+  <div class="container mt-5">
+
+    <button class="navbar-toggler m-icon d-md-none mb-3 " type="button">
+      <i class="fa-solid fa-filter filter-icon" data-bs-toggle="offcanvas" href="#filter" role="button"
+        aria-controls="offcanvasExample"></i>
+    </button>
+
+    <div class="row">
+      <div class="col-md-3 d-none d-md-block">
+        <div class="filter-section sticky-lg-top">
+          <div class="filter-ch">
+            <h4 class="filter-title mb-3 ">فلترة بالبحث</h4>
+            <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+            <select name="" id="" class="form-select mt-3 ">
+
+              <option value=""> كتب علمية</option>
+              <option value=""> الموشح الأندلسي</option>
+              <option value=""> ديوان أخاديد</option>
+              <option value=""> قصص أطفال</option>
+            </select>
+          </div>
+
+
+
+          <h4 class="filter-title mb-3">فلترة بالبحث</h4>
+          <div class="filter-radio filter-ch">
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label">أرض زيكولا</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label">البؤساء </label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> صاحب الظل الطويل</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> ثاني اثنين</label>
+            </div>
+
+          </div>
+
+          <h4 class="filter-title mb-3">فلترة بالتصنيف</h4>
+          <div class="filter-radio filter-ch">
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> تعليمي أطفال</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label">قصص </label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> تعليمي</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> رواية</label>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="col-md-9">
+        <div class="row row-cols-2 row-cols-md-4 ">
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/st1.jpg" alt="">
+              <div class="product-info">
+                <h3> كريسماس في مكة</h3>
+                <p> رواية لمحمد البساطي تتناول صراعات الهوية والإيمان من خلال تجربة شخصية في مكة. . </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 books">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/book1.jpg" alt="">
+              <div class="product-info">
+                <h3>نظرية الفستق </h3>
+                <p> لمؤلفه فهد الكندري هو كتاب يتناول التنمية الذاتية، مبتكرًا أسلوبًا يتسم بالسخرية والفكاهة. </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 14$</span>
+                  <span>22$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/st2.jpg" alt="">
+              <div class="product-info">
+                <h3>كن لنفسك كل شيء </h3>
+                <p>للكاتب جودت سعيد يتناول مفهوم الاعتماد على الذات وتفعيل طاقات الفرد لتحقيق النجاح . </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 books">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/book2.jpg" alt="">
+              <div class="product-info">
+                <h3> انفعالات النفس</h3>
+                <p> للكاتب إبراهيم الفقي يناقش كيفية التحكم في الانفعالات والعواطف وتأثيرها على حياة الفرد.</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 10$</span>
+                  <span>20$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/st3.jpg" alt="">
+              <div class="product-info">
+                <h3> أرض زيكولا</h3>
+                <p> للكاتب عمرو عبد الحميد يروي قصة شاب يُفتح أمامه عالـم جديد يدور حول قوةالخيال. </p>
+                <div class="stars mb-2 books">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 books">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/book3.jpg" alt="">
+              <div class="product-info">
+                <h3> متعة القراءة</h3>
+                <p> لكاتب يوسف زيدان يستكشف فيه أهمية قراءة الكتب وأثرها على الوعي والثقافة</p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p ">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/st4.jpg" alt="">
+              <div class="product-info">
+                <h3>في قلبي أنثى عبرية </h3>
+                <p> للكاتبة خولة حمدي تدور حول قصة حب بين شاب فلسطيني وفتاة عبرية، تستعرض التحديات الثقافية والسياسية
+                  بينهم. </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/str8.jpg" alt="">
+              <div class="product-info">
+                <h3> صاحب الظل الطويل</h3>
+                <p> لكاتبة جين ويبستر تحكي قصة جودي أبوت، اليتيمة التي تتلقى دعمًا دراسيًا من رجل غامض يُعرف بصاحب الظل
+                  .
+                </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 books">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/book4.jpg" alt="">
+              <div class="product-info">
+                <h3> سقطرى</h3>
+                <p> للكاتبة حنان لاشين تتناول موضوعات عدة تتعلق بالحب، الهوية، والانتماء. تصف الرواية جمال جزيرة سقطرى.
+                </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/st6.jpg" alt="">
+              <div class="product-info">
+                <h3> وإذا الصحف نشرت</h3>
+                <p> للكاتب عبد الرحمن منيف، يتناول قضايا النقد الاجتماعي والسياسي من خلال سرد قصصي يحاكي تعقيدات المجتمع
+                  العربي. </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 storis">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/st7.jpg" alt="">
+              <div class="product-info">
+                <h3> أنا يوسف</h3>
+                <p> للكاتب أيمن العتوم هي رواية تتناول قصة النبي يوسف عليه السلام وأحداث حياته من منظور إنساني وعاطفي. .
+                </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+          <div class="col product mb-2 books">
+            <div class="card overflow-hidden card-p">
+              <div class="quick">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="images/books/book5.jpg" alt="">
+              <div class="product-info">
+                <h3> تأثير مانديلا</h3>
+                <p> للمؤلف محمد حنفي يستكشف الكتاب كيف يمكن للأحداث والذكريات أن تتكون وتؤثر في نظرة المجتمع للأحداث
+                  والتاريخ. </p>
+                <div class="stars mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 25$</span>
+                  <span>40$</span>
+                </div>
+                <button onclick="alert('تمت إضافة المنتج إلى السلة')" class="btn btn-danger w-100 btn-product">أضف إلى
+                  السلة</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- end bunner -->
+
+
+
+  <!-- start footer  -->
+  <footer>
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 ff1">
+        <div class="col first-f f1">
+          <p>
+            متجرنا يسعى لتنمية شغف القراءة لدى الجميع وتسهيل الحصول على الكتب بأسعار بسيطة في متناول أيدي الجميع
+          </p>
+          <ul class="navbar-nav ul-foot">
+            <li><i class="fa-solid fa-location-dot"></i>تركيا - إسطنبول</li>
+            <li><i class="fa-solid fa-phone"></i>09674327889</li>
+            <li><i class="fa-solid fa-envelope"></i>book@gmail.com</li>
+          </ul>
+        </div>
+        <div class="col f2">
+          <h3>أهم الروابط</h3>
+          <ul class="navbar-nav">
+            <li class="mb-2"><a href="">الصفحة الرئيسية</a></li>
+            <li class="mb-2"><a href="">من نحن؟</a></li>
+            <li class="mb-2"><a href="">اتصل بنا </a></li>
+          </ul>
+        </div>
+        <div class="col f3">
+          <h3> التصنيفات</h3>
+          <ul class="navbar-nav">
+            <li class="mb-2"> <a href="">تعليمي</a></li>
+            <li class="mb-2"> <a href="">أدب</a></li>
+            <li class="mb-2"> <a href="">لغويات</a></li>
+            <li class="mb-2"> <a href=""> تطوير الذات</a></li>
+            <li class="mb-2"> <a href="">دين</a></li>
+          </ul>
+        </div>
+        <div class="col f4">
+          <h3> النشرة البريدية</h3>
+          <p>hlgtfdresaz\azsxdcf</p>
+          <form action="">
+            <input type="text" class="text-center w-100" placeholder="الرجاء إدخال البريد" class="form-control">
+            <button class="btn w-100 mt-2 f-btn">اشتراك</button>
+          </form>
+        </div>
+
+
+      </div>
+      <div class="text-center m-2 ff2">
+        <p>
+          جميع حقوق النشر محفوظة لدى متجر بيت الكتب 2025
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- /end footer -->
+
+
+  <!-- modal -->
+  <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel">أرض زيكولا</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row row-cols-1 row-cols-md-2 ">
+            <div class="col">
+              <img class="img-fluid p-img" src="images/books/st3.jpg" alt="">
+              <a href="product.html"><button class="btn btn-modal">تفاصيل الكتاب</button></a>
+            </div>
+            <div class="col">
+              <h1>أرض زيكولا</h1>
+              <p>"أرض زيكولا" هي سلسلة من ثلاث روايات للكاتب عمرو عبد الحميد:
+
+                <br>1. أرض زيكولا: تتبع قصة آدم الذي يصل إلى عالم زيكولا الغامض، حيث يواجه تحديات وصراعات تتعلق بالهوية
+                والهدف في الحياة.
+
+                <br>2. أخرى من أرض زيكولا: يستمر في مغامراته، ويكتشف أسرارًا جديدة ويواجه أعداء آخرين.
+
+                <br>3. مغامرات آدم في أرض زيكولا: يمثل نضوج الشخصية ويعرض صراعات أكبر تؤثر على مصير العالم.
+
+                السلسلة تجمع بين الخيال والفلسفة، وتتناول قضايا إنسانية عميقة.
+              </p>
+              <div class="price mb-2">
+                <span>السعر 25$</span>
+                <span>40$</span>
+              </div>
+              <div class="btnss">
+                <div>
+                  <div class="btn-group btns-quantity">
+                    <button type="button" class="btn btns">+</button>
+                    <button type="button" class="btn btns">1</button>
+                    <button type="button" class="btn btns">-</button>
+                  </div>
+                  <button class="btn bn">إضافة إلى السلة</button>
+                  <button class="btn bn">شراء الآن </button>
+
+                </div>
+                <hr>
+                <div class="share d-flex gap-2">
+                  <span>المشاركة: </span>
+                  <div class="share-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2"
+    tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalToggleLabel2">Modal 2</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          Hide this modal and show the first with the button below.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary" data-bs-target="#exampleModalToggle" data-bs-toggle="modal">Back to
+            first</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end modal -->
+
+
+  <!-- filter -->
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="filter" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cart">الفلترة </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+
+      <div class="filter-section sticky-lg-top">
+          <div class="filter-ch">
+            <h4 class="filter-title mb-3 ">فلترة بالبحث</h4>
+            <input type="text" class="form-control" placeholder="اكتب اسم المنتج للبحث عنه">
+            <select name="" id="" class="form-select mt-3 ">
+
+              <option value=""> كتب علمية</option>
+              <option value=""> الموشح الأندلسي</option>
+              <option value=""> ديوان أخاديد</option>
+              <option value=""> قصص أطفال</option>
+            </select>
+          </div>
+
+
+
+          <h4 class="filter-title mb-3">فلترة بالبحث</h4>
+          <div class="filter-radio filter-ch">
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label">أرض زيكولا</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label">البؤساء </label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> صاحب الظل الطويل</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> ثاني اثنين</label>
+            </div>
+
+          </div>
+
+          <h4 class="filter-title mb-3">فلترة بالتصنيف</h4>
+          <div class="filter-radio filter-ch">
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> تعليمي أطفال</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label">قصص </label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> تعليمي</label>
+            </div>
+            <div class="mb-3">
+              <input name="cate" type="radio" class="form-check-input">
+              <label for="" class="form-label"> رواية</label>
+            </div>
+
+          </div>
+        </div>
+
+
+
+
+
+    </div>
+
+
+  </div>
+
+  </div>
+  </div>
+
+
+  <!--end filter -->
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
